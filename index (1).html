@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0F08">
+<title>Urban Padel Tour</title>
+<meta name="description" content="Join Urban Padel Tour tournaments, find a partner and climb the padel rankings.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:inherit}
+.root{font-family:'Barlow',sans-serif;color:#0B0F08;width:100%;background-color:#E3F3BB;background-image:radial-gradient(rgba(70,120,0,.14) 1px,transparent 1.6px),repeating-linear-gradient(135deg,rgba(255,255,255,.32) 0 2px,transparent 2px 16px);background-size:18px 18px,auto}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.hd{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;margin:0;line-height:1.02}
+.nav{background:#0B0F08;border-bottom:4px solid #9AE62A}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#F4FBE0}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{color:#E9F7C6;text-decoration:none;font-weight:600;padding:0 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{background:#1B2612;color:#B6F23C}
+.auth{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.lime{background:#9AE62A;color:#0B0F08}.lime:hover{background:#B2F24F}
+.ghostd{color:#E9F7C6;border-color:#3A4A22;background:transparent}.ghostd:hover{border-color:#9AE62A}
+.outline{border-color:#0B0F08;color:#0B0F08;background:transparent}.outline:hover{background:#0B0F08;color:#C8F56A}
+.dark{background:#0B0F08;color:#C8F56A}.dark:hover{background:#1B2612}
+.card{background:#FBFFEF;border:1px solid #CFE59A;border-radius:18px;box-shadow:0 6px 18px rgba(40,70,0,.08)}
+.tag{display:inline-block;padding:4px 11px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em}
+.t-beg{background:#fff;border:1.5px solid #3F7A00;color:#2F6200}
+.t-adv{background:#0B0F08;color:#B6F23C}
+.t-mix{background:#9AE62A;color:#0B0F08}
+.t-open{border:1.5px solid #0B0F08;color:#0B0F08}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#2F6200;margin:0 0 6px}
+.h2{font-size:40px}
+.sec{padding:56px 0 0}
+.slot{width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#C9EE7F,#9AE62A);border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#1A2A06}
+.muted{color:#3A4A22}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#3A4A22;margin:0 0 2px}
+.val{font-weight:600;margin:0}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #0B0F08;background:transparent;font-weight:600;font-size:15px;font-family:inherit;color:#0B0F08;cursor:pointer}
+.chip.on{background:#0B0F08;color:#C8F56A}
+.ico{width:48px;height:48px;border-radius:14px;background:#9AE62A;color:#0B0F08;display:flex;align-items:center;justify-content:center;flex:none}
+.row{display:grid;grid-template-columns:36px 44px 1fr auto auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid #DDEBB8}
+.av{width:44px;height:44px;border-radius:50%;background:#0B0F08;color:#B6F23C;font-weight:700;display:flex;align-items:center;justify-content:center}
+.foot a{color:#CFE3A0;text-decoration:none}.foot a:hover{color:#B6F23C}
+.h1big{font-size:84px}
+.cta .btn{flex:1 1 auto}
+@media (max-width:700px){
+.wrap{padding:0 16px}
+.h1big{font-size:54px}
+.h2{font-size:32px}
+.sec{padding-top:40px}
+.navin{flex-direction:column;align-items:stretch;gap:10px;padding-top:12px;padding-bottom:12px}
+.brand{justify-content:center}
+.links{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;width:100%;max-width:100%;min-width:0}
+.brand{width:100%;max-width:100%;min-width:0}
+.brand span{white-space:normal;line-height:1}
+.links a{white-space:nowrap}
+.auth{width:100%}.auth .btn{flex:1}
+.cta .btn{flex:1 1 100%}
+.row{grid-template-columns:28px 40px 1fr auto}
+.row .tag{display:none}
+}
+</style>
+</head>
+<body>
+<div class="root">
+
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="#"><img src="logo.png" alt="Urban Padel Tour logo" style="height:104px;width:auto;display:block"><span class="hd" style="font-size:28px">Urban Padel Tour</span></a>
+<nav class="links" aria-label="Main"><a href="#">Tournaments</a><a href="#">Find a Partner</a><a href="#">Rankings</a><a href="#">Coaches</a><a href="#">Courts</a></nav>
+<div class="auth"><a class="btn ghostd" href="#">Log in</a><a class="btn lime" href="#">Sign up free</a></div>
+</div></header>
+
+<main>
+<section class="wrap" style="padding-top:48px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px;align-items:center">
+<div>
+<p class="eyebrow">[SEASON] · Registration open</p>
+<h1 class="hd h1big">Play. Compete. <span style="background:#9AE62A;padding:0 12px;border-radius:10px;display:inline-block;transform:skewX(-6deg)">Rise.</span></h1>
+<p class="muted" style="font-size:19px;line-height:1.5;margin:20px 0 28px;max-width:520px">Join Urban Padel Tour tournaments, find your perfect partner and climb the rankings. Free for every player.</p>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap">
+<a class="btn dark" href="#" style="min-height:52px;font-size:17px">Join the main tournament</a>
+<a class="btn outline" href="#" style="min-height:52px;font-size:17px">Create free account</a>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:28px">
+<span class="tag t-beg">All levels</span><span class="tag t-mix">Pay with Instapay</span><span class="tag t-adv">Confirm on WhatsApp</span>
+</div>
+</div>
+
+<article class="card" style="padding:18px">
+<div class="slot"="">Main tournament photo</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 0 4px;flex-wrap:wrap">
+<span class="tag t-adv">MAIN TOURNAMENT</span><span class="tag t-mix">[LEVEL]</span>
+</div>
+<h2 class="hd" style="font-size:34px;margin:6px 0 14px">[Tournament name]</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-bottom:16px">
+<div><p class="lbl">Date &amp; time</p><p class="val">[DATE · TIME]</p></div>
+<div><p class="lbl">Court location</p><p class="val">[VENUE, AREA]</p></div>
+<div><p class="lbl">Entry fee</p><p class="val">[FEE] EGP per team</p></div>
+<div><p class="lbl">Teams</p><p class="val">[00] of [00] registered</p></div>
+</div>
+<div style="height:10px;border-radius:999px;background:#DDEBB8;margin-bottom:16px"><div style="width:60%;height:100%;border-radius:999px;background:#2F6200"></div></div>
+<a class="btn lime" href="#" style="width:100%;min-height:52px;font-size:17px">Join now</a>
+</article>
+</div>
+</section>
+
+<section class="wrap sec">
+<p class="eyebrow">Explore</p>
+<h2 class="hd h2" style="margin-bottom:20px">Everything padel, in one place</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px">
+<a class="card" href="#" style="padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:12px"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg></span><b style="font-size:19px">Tournaments</b><span class="muted">Browse, register and pay by Instapay.</span></a>
+<a class="card" href="#" style="padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:12px"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14c2.5 0 4.5 2 4.5 5"></path></svg></span><b style="font-size:19px">Find a Partner</b><span class="muted">Match with players at your level.</span></a>
+<a class="card" href="#" style="padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:12px"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"></path></svg></span><b style="font-size:19px">Rankings</b><span class="muted">Earn points and climb your category.</span></a>
+<a class="card" href="#" style="padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:12px"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.2"></circle><path d="M5 21c0-4 3-7 7-7s7 3 7 7"></path></svg></span><b style="font-size:19px">Coaches</b><span class="muted">Train with certified coaches near you.</span></a>
+<a class="card" href="#" style="padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:12px"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span><b style="font-size:19px">Courts</b><span class="muted">Venues, locations and contacts.</span></a>
+</div>
+</section>
+
+<section class="wrap sec">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px">
+<div><p class="eyebrow">Upcoming</p><h2 class="hd h2">Tournaments by level</h2></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap" role="group" aria-label="Filter by level"><button class="chip on" data-filter="all" aria-pressed="true">All</button><button class="chip" data-filter="beginners" aria-pressed="false">Beginners</button><button class="chip" data-filter="advanced" aria-pressed="false">Advanced</button><button class="chip" data-filter="mixed" aria-pressed="false">Mixed</button><button class="chip" data-filter="open-d" aria-pressed="false">Open D</button></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px">
+<article class="card" data-level="beginners" style="padding:14px"><div class="slot"="" style="aspect-ratio:16/10">Tournament photo</div><div style="padding:14px 4px 4px"><span class="tag t-beg">Beginners</span><h3 class="hd" style="font-size:26px;margin:10px 0 8px">[Tournament name]</h3><p class="muted" style="margin:0 0 4px">[DATE · TIME]</p><p class="muted" style="margin:0 0 14px">[VENUE, AREA]</p><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px"><b>[FEE] EGP</b><span class="muted">[00] slots left</span></div><a class="btn dark" href="#" style="width:100%">View &amp; join</a></div></article>
+<article class="card" data-level="advanced" style="padding:14px"><div class="slot"="" style="aspect-ratio:16/10">Tournament photo</div><div style="padding:14px 4px 4px"><span class="tag t-adv">Advanced</span><h3 class="hd" style="font-size:26px;margin:10px 0 8px">[Tournament name]</h3><p class="muted" style="margin:0 0 4px">[DATE · TIME]</p><p class="muted" style="margin:0 0 14px">[VENUE, AREA]</p><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px"><b>[FEE] EGP</b><span class="muted">[00] slots left</span></div><a class="btn dark" href="#" style="width:100%">View &amp; join</a></div></article>
+<article class="card" data-level="mixed" style="padding:14px"><div class="slot"="" style="aspect-ratio:16/10">Tournament photo</div><div style="padding:14px 4px 4px"><span class="tag t-mix">Mixed</span><h3 class="hd" style="font-size:26px;margin:10px 0 8px">[Tournament name]</h3><p class="muted" style="margin:0 0 4px">[DATE · TIME]</p><p class="muted" style="margin:0 0 14px">[VENUE, AREA]</p><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px"><b>[FEE] EGP</b><span class="muted">[00] slots left</span></div><a class="btn dark" href="#" style="width:100%">View &amp; join</a></div></article>
+<article class="card" data-level="open-d" style="padding:14px"><div class="slot"="" style="aspect-ratio:16/10">Tournament photo</div><div style="padding:14px 4px 4px"><span class="tag t-open">Open D</span><h3 class="hd" style="font-size:26px;margin:10px 0 8px">[Tournament name]</h3><p class="muted" style="margin:0 0 4px">[DATE · TIME]</p><p class="muted" style="margin:0 0 14px">[VENUE, AREA]</p><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px"><b>[FEE] EGP</b><span class="muted">[00] slots left</span></div><a class="btn dark" href="#" style="width:100%">View &amp; join</a></div></article>
+</div>
+</section>
+
+<section class="wrap sec">
+<p class="eyebrow">How it works</p>
+<h2 class="hd h2" style="margin-bottom:20px">Join in three simple steps</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px">
+<div class="card" style="padding:22px;display:flex;gap:16px"><span class="ico hd" style="font-size:26px">1</span><div><b style="font-size:19px">Register</b><p class="muted" style="margin:6px 0 0">Create your free account and pick a tournament and level.</p></div></div>
+<div class="card" style="padding:22px;display:flex;gap:16px"><span class="ico hd" style="font-size:26px">2</span><div><b style="font-size:19px">Pay by Instapay</b><p class="muted" style="margin:6px 0 0">Send the entry fee to the Instapay number shown on the tournament page.</p></div></div>
+<div class="card" style="padding:22px;display:flex;gap:16px"><span class="ico hd" style="font-size:26px">3</span><div><b style="font-size:19px">Confirm on WhatsApp</b><p class="muted" style="margin:6px 0 0">Send the payment screenshot and we confirm your spot.</p></div></div>
+</div>
+</section>
+
+<section class="wrap sec">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+<div>
+<p class="eyebrow">Leaderboard</p><h2 class="hd h2" style="margin-bottom:16px">Top players</h2>
+<div class="card" style="overflow:hidden">
+<div class="row"><b class="hd" style="font-size:24px">1</b><span class="av">P1</span><b>[Player name]</b><span class="tag t-adv">Advanced</span><b>[000] pts</b></div>
+<div class="row"><b class="hd" style="font-size:24px">2</b><span class="av">P2</span><b>[Player name]</b><span class="tag t-mix">Mixed</span><b>[000] pts</b></div>
+<div class="row"><b class="hd" style="font-size:24px">3</b><span class="av">P3</span><b>[Player name]</b><span class="tag t-open">Open D</span><b>[000] pts</b></div>
+<div class="row"><b class="hd" style="font-size:24px">4</b><span class="av">P4</span><b>[Player name]</b><span class="tag t-beg">Beginners</span><b>[000] pts</b></div>
+<div class="row" style="border-bottom:0"><b class="hd" style="font-size:24px">5</b><span class="av">P5</span><b>[Player name]</b><span class="tag t-adv">Advanced</span><b>[000] pts</b></div>
+</div>
+</div>
+<div>
+<p class="eyebrow">Partner board</p><h2 class="hd h2" style="margin-bottom:16px">Looking for a partner</h2>
+<div class="card" style="overflow:hidden">
+<div class="row" style="grid-template-columns:44px 1fr auto"><span class="av">P1</span><div><b>[Player name]</b><div class="muted" style="font-size:15px">[Day, time] · [Area] · Advanced</div></div><a class="btn outline" href="#" style="min-height:44px;padding:0 14px">Message</a></div>
+<div class="row" style="grid-template-columns:44px 1fr auto"><span class="av">P2</span><div><b>[Player name]</b><div class="muted" style="font-size:15px">[Day, time] · [Area] · Beginners</div></div><a class="btn outline" href="#" style="min-height:44px;padding:0 14px">Message</a></div>
+<div class="row" style="grid-template-columns:44px 1fr auto"><span class="av">P3</span><div><b>[Player name]</b><div class="muted" style="font-size:15px">[Day, time] · [Area] · Mixed</div></div><a class="btn outline" href="#" style="min-height:44px;padding:0 14px">Message</a></div>
+<div class="row" style="grid-template-columns:44px 1fr auto;border-bottom:0"><span class="av">P4</span><div><b>[Player name]</b><div class="muted" style="font-size:15px">[Day, time] · [Area] · Open D</div></div><a class="btn outline" href="#" style="min-height:44px;padding:0 14px">Message</a></div>
+</div>
+<a class="btn lime" href="#" style="margin-top:16px">Post “I need a partner”</a>
+</div>
+</div>
+</section>
+
+<section class="wrap sec" style="padding-bottom:56px">
+<div style="background:#0B0F08;color:#F4FBE0;border-radius:22px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:6px solid #9AE62A">
+<div><h2 class="hd" style="font-size:38px;color:#C8F56A">Ready to hit the court?</h2><p style="margin:10px 0 0;color:#CFE3A0;font-size:18px">Create your free player profile in under a minute.</p></div>
+<a class="btn lime" href="#" style="min-height:52px;font-size:17px">Sign up free</a>
+</div>
+</section>
+</main>
+
+<footer class="foot" style="background:#0B0F08;color:#CFE3A0;border-top:4px solid #9AE62A">
+<div class="wrap" style="padding-top:32px;padding-bottom:32px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
+<div style="display:flex;align-items:center;gap:12px"><img src="logo.png" alt="" style="height:88px;width:auto"><div><b class="hd" style="font-size:22px;color:#F4FBE0;display:block">Urban Padel Tour</b><span style="font-size:15px">© [YEAR] Urban Padel Tour. All rights reserved.</span></div></div>
+<nav style="display:flex;gap:6px;flex-wrap:wrap" aria-label="Footer"><a href="#" style="padding:12px">Tournaments</a><a href="#" style="padding:12px">Rankings</a><a href="#" style="padding:12px">Coaches</a><a href="#" style="padding:12px">Contact on WhatsApp</a><a href="#" style="padding:12px">Privacy</a></nav>
+</div>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});
+b.classList.add('on');b.setAttribute('aria-pressed','true');
+var f=b.dataset.filter;
+document.querySelectorAll('[data-level]').forEach(function(c){c.hidden=!(f==='all'||c.dataset.level===f)});
+});});
+</script>
+</body>
+</html>
